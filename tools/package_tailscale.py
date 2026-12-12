@@ -9,8 +9,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'sources/service.tailscale'
-VERSION = '1.104.7'
-SHA256 = 'd6bed2720310b328b861f943d7b4016c5358a9bad60575eb51e8143b79068484'
+VERSION = '1.106.5'
+SHA256 = '1b73d75f98f3cbc86783b6a8354e1c1935946b025703311cf3dee2ba473b0c14'
 
 def fetch(url):
     with urllib.request.urlopen(url, timeout=120) as response:
@@ -39,7 +39,7 @@ def main():
             # Retain the customized service, settings, networking and persistent state.
             # Only substitute the Kodi 21.3 metadata; binaries and service files stay identical.
             xml = files['addon.xml'].decode('utf-8')
-            xml = xml.replace('22.0.13.101', '21.3.13.101')
+            xml = xml.replace('22.0.14.101', '21.3.14.101')
             xml = xml.replace('CoreELEC 22/Piers', 'CoreELEC 21.3/AVDVPlus')
             xml = xml.replace('CoreELEC 22', 'CoreELEC 21.3')
             xml = xml.replace('Kodi 22', 'Kodi 21.3')

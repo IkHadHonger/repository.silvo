@@ -44,7 +44,7 @@ class TailscaleTests(unittest.TestCase):
             self.assertEqual(result.stdout, 'true/false')
 
     def test_package(self):
-        for channel, version in (('piers', '22.0.13.101'), ('avdvplus', '21.3.13.101')):
+        for channel, version in (('piers', '22.0.14.101'), ('avdvplus', '21.3.14.101')):
             with self.subTest(channel=channel):
                 package = ROOT / channel / 'service.tailscale' / f'service.tailscale-{version}.zip'
                 self.assertEqual(hashlib.sha256(package.read_bytes()).hexdigest(), package.with_suffix('.zip.sha256').read_text().split()[0])
@@ -65,7 +65,7 @@ class TailscaleTests(unittest.TestCase):
                     self.assertFalse(any('tailscaled.state' in n or 'addon_data' in n for n in archive.namelist()))
 
     def test_catalog(self):
-        for channel, version in (('piers', '22.0.13.101'), ('avdvplus', '21.3.13.101')):
+        for channel, version in (('piers', '22.0.14.101'), ('avdvplus', '21.3.14.101')):
             with self.subTest(channel=channel):
                 catalog = ROOT / channel / 'addons.xml'
                 self.assertEqual(hashlib.md5(catalog.read_bytes()).hexdigest(), catalog.with_suffix('.xml.md5').read_text().strip())
