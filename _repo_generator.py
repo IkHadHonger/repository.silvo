@@ -42,7 +42,7 @@ class RepoGenerator:
         """Find all channel directories in current path"""
         channels = []
         for item in Path('.').iterdir():
-            if item.is_dir() and item.name in ['piers', 'stable', 'alpha', 'beta']:
+            if item.is_dir() and item.name in ['piers', 'piers-testing', 'stable', 'alpha', 'beta']:
                 channels.append(item.name)
         return sorted(channels)
 
@@ -158,6 +158,13 @@ class RepoGenerator:
             entries.append(f"{channel}/")
         if Path('repository.ikhadhonger').is_dir():
             entries.append("repository.ikhadhonger/")
+
+        if Path('repository.ikhadhonger.testing').is_dir():
+            entries.append("repository.ikhadhonger.testing/")
+        if Path('piers').is_dir() and "piers/" not in entries:
+            entries.append("piers/")
+        if Path('piers-testing').is_dir() and "piers-testing/" not in entries:
+            entries.append("piers-testing/")
 
         links = '\n'.join(f'<a href="{e}">{e}</a>' for e in sorted(entries))
         hidden_block = f'''<!-- Hidden directory listing for Kodi file manager -->

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.ikhadhonger.testing" name="IkHadHonger Piers Testing Repository" version="1.0.0" provider-name="IkHadHonger">
+    <extension point="xbmc.addon.repository" name="IkHadHonger Piers Testing Repository">
+        <dir minversion="21.9.1">
+            <info compressed="false">https://raw.githubusercontent.com/IkHadHonger/repository.silvo/cube-custom/piers-testing/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/IkHadHonger/repository.silvo/cube-custom/piers-testing/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/IkHadHonger/repository.silvo/cube-custom/piers-testing/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Experimental Kodi Piers add-ons</summary>
+        <description lang="en_GB">Separate testing channel for experimental Jellyfin builds. Install only on test devices.</description>
+        <platform>all</platform>
+    </extension>
+</addon>
