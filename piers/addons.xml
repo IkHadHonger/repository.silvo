@@ -329,7 +329,7 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 
 <addon id="script.skin.info.service"
 	   name="Skin Info Service"
-	   version="2.0.1~beta13"
+	   version="2.0.3"
 	   provider-name="MikeSiLVO">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1" />
@@ -364,24 +364,11 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 			<fanart>fanart.jpg</fanart>
 		</assets>
 		<news>
-2.0.1~beta13
-- The database is rebuilt, so online data is fetched again on first run
-- New widgets: Continue Watching, Next Up (Favourites), Recent Videos, Favourites, Upcoming Episodes and TMDB Discover
-- Trakt widgets for watchlist, history, in progress, Next Up, most played and lists
-- Online properties for episodes and for add-on widget items outside the library
-- Live TV properties for the guide, channels, recordings and timers, with a Fix match context menu item
-- Player properties for the playing season, live TV, and the artist's discography and similar artists
-- New properties for awards, Rotten Tomatoes counts, star ratings, HDR, audio and subtitle language, watch time and image color
-- Ratings sources can each be turned off, and the IMDb Top 250 can update itself daily
-- Artwork review covers episodes and music videos, adds Fanart.tv 4K backgrounds and season keyart, with a full size view
-- Estuary versions of the actor, video info, artwork and image dialogs
-- Actor info covers crew as well as cast, and TMDB search can open the info dialog
-- Slideshow can follow a playlist or library node, and includes music videos
-- Metadata editor handles movie sets and song moods
-- Less input lag while the services run, and Kodi 22 closes faster after a library scan
-- Fix a rare Kodi crash when closing a library window
-- Fix home properties and blur being cleared by modal dialogs
-- Fix ratings and awards showing on the wrong item when a movie and a show share a TMDB id
+2.0.3
+- Discovery widget items not in the library open the add-on's own video info dialog
+- Estuary video info: Director and Writer work on episodes
+- Estuary video info: person clicks work for online movies and shows
+- Favourites widget keeps shows favourited from genre or in-progress lists
 		</news>
 		<summary lang="cs_CZ">Poskytuje vzhledům podrobné informace o médiích a grafiku.</summary>
 		<summary lang="en_GB">Provides rich media info and artwork to skins.</summary>
@@ -390,8 +377,9 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 		<summary lang="fr_FR">Fournit aux habillages des informations enrichies sur les médias ainsi que leurs visuels.</summary>
 		<summary lang="hu_HU">Médiainformációkat és grafikákat biztosít a felszínekhez.</summary>
 		<summary lang="it_IT">Fornisce informazioni sui media e artwork di alta qualità alle skin.</summary>
-		<summary lang="pl_PL">Dostarcza bogatych informacji o mediach i grafikę dla skórek.</summary>
+		<summary lang="pl_PL">Dostarcza bogatych informacji o mediach i grafiki dla skór.</summary>
 		<summary lang="ru_RU">Предоставляет обложкам подробную информацию о медиа и иллюстрации.</summary>
+		<summary lang="sv_SE">Ger skal omfattande medieinformation och bilder.</summary>
 		<summary lang="zh_CN">为皮肤提供丰富的媒体信息和艺术图。</summary>
 		<description lang="cs_CZ">Služba Skin Info Service poskytuje vzhledům podrobná metadata a grafiku nad rámec toho, co Kodi standardně zpřístupňuje. Přidává další vlastnosti, například hodnocení z více zdrojů, grafiku, podrobnosti o streamu a informace o obsazení a ději filmů, seriálů, epizod, sbírek filmů, hudebních videoklipů, interpretů a alb; využívá přitom knihovnu i online data. Obsahuje také nástroj pro vyhledání animovaných plakátů GIF a jejich přidání do knihovny.</description>
 		<description lang="en_GB">Skin Info Service provides skins with rich metadata and artwork beyond what Kodi exposes by default. It adds extra properties such as ratings from multiple sources, artwork, stream details, and cast and plot information for movies, TV shows, episodes, sets, music videos, artists, and albums, drawing on both your library and online data. It also includes a tool to find and add animated GIF posters to your library.</description>
@@ -400,8 +388,9 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 		<description lang="fr_FR">Skin Info Service fournit des informations supplémentaires telles que les notes, les illustrations et les détails de flux pour les films, les séries, les sagas, les artistes et les albums. Comprend un outil de recherche d&apos;affiches GIF pour trouver et ajouter automatiquement des affiches GIF animées à votre médiathèque.</description>
 		<description lang="hu_HU">A Skin Info Service gazdag metaadatokkal és grafikákkal látja el a felszíneket, amelyek túlmutatnak azon, amit a Kodi alapértelmezés szerint megjelenít. Extra tulajdonságokat ad hozzá, például értékeléseket több forrásból, grafikákat, streamelési részleteket, valamint szereplő- és cselekményinformációkat filmekhez, tévéműsorokhoz, epizódokhoz, díszletekhez, videoklipekhez, előadókhoz és albumokhoz, mind a médiatárad, mind az online adatok felhasználásával. Tartalmaz egy eszközt is, amellyel animált GIF-posztereket kereshetsz és adhatsz hozzá a médiatáradhoz.</description>
 		<description lang="it_IT">Skin Info Service fornisce alle skin metadati e artwork avanzati, oltre a quanto Kodi mostra di default. Aggiunge proprietà extra come le valutazioni da più fonti, artwork, dettagli del flusso e informazioni su cast e trama per film, serie TV, episodi, saghe cinematografiche, video musicali, artisti e album, attingendo sia dalla libreria che dai dati online. Include anche uno strumento per trovare e aggiungere poster GIF animati alla libreria.</description>
-		<description lang="pl_PL">Skin Info Service dostarcza skórkom bogate metadane i grafikę, wykraczając daleko poza to, co Kodi udostępnia domyślnie. Dodaje dodatkowe właściwości, takie jak oceny z wielu źródeł, grafikę, szczegóły transmisji oraz informacje o obsadzie i fabule filmów, seriali, odcinków, kolekcji filmowych, teledysków, wykonawców i albumów, korzystając zarówno z Twojej biblioteki, jak i danych online. Zawiera również narzędzie do wyszukiwania i dodawania animowanych plakatów GIF do Twojej biblioteki.</description>
+		<description lang="pl_PL">Skin Info Service dostarcza skórom bogate metadane i grafikę, wykraczając daleko poza to, co Kodi udostępnia domyślnie. Dodaje dodatkowe właściwości, takie jak oceny z wielu źródeł, grafikę, szczegóły techniczne mediów oraz informacje o obsadzie i fabule filmów, seriali, odcinków, kolekcji filmowych, teledysków, wykonawców i albumów, korzystając zarówno z Twojej biblioteki, jak i danych online. Zawiera również narzędzie do wyszukiwania i dodawania animowanych plakatów GIF do Twojej biblioteki.</description>
 		<description lang="ru_RU">Skin Info Service предоставляет обложкам расширенные метаданные и иллюстрации, выходящие за рамки стандартных возможностей Kodi. Он добавляет дополнительные свойства, такие как рейтинги из нескольких источников, иллюстрации, сведения о потоках, а также информацию об актёрах и сюжете для фильмов, сериалов, серий, киноциклов, музыкальных клипов, исполнителей и альбомов, используя как вашу медиатеку, так и данные из интернета. Также включает инструмент для поиска и добавления в медиатеку анимированных постеров в формате GIF.</description>
+		<description lang="sv_SE">Skin Info Service ger skal omfattande metadata och bilder utöver det som Kodi visar som standard. Tillägget lägger till extra egenskaper, till exempel betyg från flera källor, bilder, strömningsinformation samt uppgifter om medverkande och handling för filmer, tv-serier, avsnitt, samlingar, musikvideor, artister och album, med data från både ditt bibliotek och nätet. Det innehåller även ett verktyg för att hitta och lägga till animerade GIF-affischer i ditt bibliotek.</description>
 		<description lang="zh_CN">皮肤信息服务为皮肤提供超出 Kodi 默认范围的丰富元数据和艺术图。它添加了多种额外属性,例如来自多个来源的评分、艺术图、流媒体详情,以及电影、电视剧、剧集、合集、音乐视频、艺术家和专辑的演员阵容和剧情信息,数据来源包括您的媒体库和在线数据。它还包含一个工具,用于查找并向您的媒体库添加动画 GIF 海报。</description>
 		<disclaimer lang="cs_CZ">Tento doplněk využívá službu TMDb a její rozhraní API, ale nemá od TMDb oficiální podporu, certifikaci ani jiné schválení.</disclaimer>
 		<disclaimer lang="en_GB">This add-on uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</disclaimer>
@@ -409,31 +398,29 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 		<disclaimer lang="it_IT">Questo add-on usa TMDB e le API di TMDB, ma non è approvato, certificato o altrimenti autorizzato da TMDB.</disclaimer>
 		<disclaimer lang="pl_PL">Ten dodatek korzysta z serwisu TMDB i interfejsów API TMDB, ale nie jest zatwierdzony, certyfikowany ani w żaden inny sposób wspierany przez TMDB.</disclaimer>
 		<disclaimer lang="ru_RU">Это дополнение использует TMDB и API TMDB, но не одобрено, не сертифицировано и иным образом не поддержано TMDB.</disclaimer>
+		<disclaimer lang="sv_SE">Detta tillägg använder TMDB och TMDB:s API:er, men är inte rekommenderat, certifierat eller på annat sätt godkänt av TMDB.</disclaimer>
+		<disclaimer lang="zh_CN">本插件使用 TMDB 及 TMDB API，但未获得 TMDB 的认可、认证或以其他方式批准。</disclaimer>
 	</extension>
 </addon>
-<addon id="script.skinshortcuts" name="Skin Shortcuts" version="3.0.6~beta1" provider-name="MikeSiLVO">
+<addon id="script.skinshortcuts" name="Skin Shortcuts" version="3.0.7~beta2" provider-name="MikeSiLVO">
     <requires>
         <import addon="xbmc.python" version="3.0.2"/>
     </requires>
     <extension point="xbmc.python.script" library="default.py"/>
     <extension point="xbmc.addon.metadata">
         <news>
-3.0.6~beta1
-  - Fix: a reset or restored item shows its widget and background without reopening the dialog
-  - Fix: the id property is wrapped in $NUMBER
+3.0.7~beta2
+  - BREAKING: icon overrides no longer match by file name; list each icon to replace
+  - Deprecated: {menuitem} in widget paths, use {item} instead; {menuitem} will be removed in a future version
+  - Add: error notifications for markers a template does not build, an unknown insert in a submenu template and a value iterate with no as attribute
+  - Change: submenuVisibility set on an item or its menu defaults is kept in every template
+  - Change: Back in the view dialog returns to the picked row
+  - Misc fixes and improvements
 
-3.0.5
-  - Fix: a skin made for Skin Shortcuts v2 shows a modal leading to the skin setting or Add-ons
-  - Fix: the menu shows on the first start after a Kodi upgrade
-  - Add: a visible condition on property options
-  - Add: more reset labels for skins
-  - Add: template content that cannot be built is reported, with the fix in the log
-  - Fix: PVR channel shortcuts play the channel
-  - Fix: edits to an item a visible condition hides are kept on save
-  - Fix: a damaged userdata file falls back to skin defaults, keeping a .bak copy
-  - Fix: picking a new shortcut replaces the previous item's visible condition
-  - Fix: custom widget includes are built for every widget slot
-  - Fix: editing in a subdialog stays on the item it was opened for
+3.0.7~beta1
+  - Add: skinshortcuts-picker covers every screen of the view dialog
+  - Add: name, reset, content and default properties on view dialog rows
+  - Change: content types with fewer than two views are left out of the view dialog
   - Misc fixes and improvements
 
         </news>
@@ -452,6 +439,7 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
         <summary lang="it_IT">Menu personalizzati, proprietà e grafica per le skin</summary>
         <summary lang="pl_PL">Niestandardowe menu, właściwości i grafika dla skór</summary>
         <summary lang="ru_RU">Пользовательские меню, свойства и иллюстрации для обложек</summary>
+        <summary lang="sv_SE">Anpassade menyer, egenskaper och bilder för skal</summary>
         <summary lang="zh_CN">皮肤自定义菜单、属性与艺术图</summary>
         <description lang="ar_SA">إضافة مخصصه للمظهر لتوفير إدارة بسيطة للودجيت &quot;الأقسام&quot; و الاختصارات على الشاشة (تتطلب دعم المظهر لها)</description>
         <description lang="bs_BA">Dodatak za skinove koji omogućava jednostavno upravljanje i prikaz korisničkih prečica (potrebna je podrška za skinove)</description>
@@ -504,11 +492,11 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
   </extension>
 </addon>
 
-<addon id="skin.aeon.nox.silvo" version="11.0.0.54" name="Aeon Nox: SiLVO" provider-name="SiLVO">
+<addon id="skin.aeon.nox.silvo" version="11.0.0.55" name="Aeon Nox: SiLVO" provider-name="SiLVO">
 	<requires>
 		<import addon="xbmc.gui" version="5.18.0" />
-		<import addon="script.skinshortcuts" version="3.0.4" />
-		<import addon="script.skin.info.service" version="2.0.1~beta13" />
+		<import addon="script.skinshortcuts" version="3.0.7~beta2" />
+		<import addon="script.skin.info.service" version="2.0.3" />
 		<import addon="resource.images.studios.white" version="0.0.1" />
 		<import addon="resource.images.recordlabels.white" version="0.0.1" />
 		<import addon="resource.images.weathericons.white" version="0.0.1" />
@@ -539,60 +527,17 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 		</assets>
 
 		<news>
-11.0.0~beta7
-- Replace Artist Slideshow with Skin Info Service artist fanart
-- Fix TMDb search not opening the info dialog
-- Fix searches and music video lists for names with &amp;, commas or quotes
-- Fix missing PVR seek bar edit markers
-- Fix the music TriPanel user rating flag
-- Fix webrip case art on the live background
-- Performance improvements for low-power devices
-- Translation updates
-
-11.0.0~beta6
-- Add saved searches to the PVR breadcrumb
-- Load only the similar titles the info dialog shows
-- Fix mouse support for the Skin Shortcuts action buttons
-- Fix the PVR search details panel fading out late
-- Translation updates
-
-11.0.0~beta5
-- Rework the PVR search window, group manager, and guide search (wip)
-- Standardize PVR channel, recording, timer, and info panels plus the event log (wip)
-- Add a recording indicator to the list item overlay
-- Add a focused scrollbar color setting and standardize scrollbars across views and dialogs (wip)
-- Add a drop shadow to back panels (wip)
-- Add 1.00, 1.19, and 1.90 aspect ratio flags
-- Add new Skin Info Service widgets and swap the Kodi fanart backgrounds for Skin Info Service slideshows
-- Add a two line layout for Skin Shortcuts pickers
-- Add a monospace font to the text viewer
-- Show set actors above movies in the set panel
-- Full height biography with dimensions moved off the image panel
-- Hide add-on info while add-on settings is open
-- Fix texture references failing on case sensitive filesystems
-- Fix the button for disabling idle shutdown not appearing
-- Various view, panel, focus, and label fixes
-- Translation updates
-
-11.0.0~beta1-beta4
-- Update for Skin Info Service v2 and Skin Shortcuts v3
-- Move video and person info dialogs to Skin Info Service windows with a navigable stack for cast, recommendations, and similar titles
-- Reorganize home widgets into Skin Info Service and TMDb Helper submenus with new seasonal and TMDb/Trakt discovery widgets
-- Rework letter jump with plugin-driven lists and music library support
-- Add music video support to RightList, LowList, and Icons views
-- Add music video fullscreen info with online data (record label, Last.fm stats) and an online metadata toggle
-- Add video info runtime for sets and TV shows
-- Add DTS-ES, DTS 96/24, and DTS Express audio flags, NL:14 certification, and a LaserDisc source icon
-- Add Danish and German Plex rating syntax and fix the FSK-0 icon
-- Gate the Seasons-falling-behind action behind a confirmation
-- Playlist backgrounds now work in submenus
-- Hide the seekbar while SkipTro is auto-skipping
-- Scope the reset button to the main menu only
-- Various widget, view, layout, label, and scrolling fixes
+11.0.0~beta11
+- Add a setting to hide the unwatched episode count in widgets
+- Add the watched mode option to the smart playlist editor
+- Show the teletext button only when teletext is available, in both video OSD layouts
+- Close info when opening channels or the guide from the OSD
+- Fix the edit action description in the menu editor
 - Translation updates
 		</news>
 
 		<summary lang="af_ZA">Geskep deur BigNoid, Modded deur SiLVO, en Widgets deur Mr. V</summary>
+		<summary lang="ca_ES">Creada per BigNoid, modificada per SiLVO i amb ginys de Mr. V</summary>
 		<summary lang="cs_CZ">Vytvořil BigNoid, upravil SiLVO, widgety od Mr. V</summary>
 		<summary lang="de_DE">Erstellt von BigNoid, modifiziert von SiLVO, Widgets von Mr. V</summary>
 		<summary lang="el_GR">Created by BigNoid, Modded by SiLVO, and Widgets by Mr. V</summary>
@@ -630,6 +575,7 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 		<summary lang="zh_TW">由BigNoid原創，SiLVO進行改造，以及由Mr. V製作的小工具</summary>
 
 		<description lang="af_ZA">Heeltemal oor ontwerp om 'n moderne aansig te skep, terwyl die klassieke Aeon gevoel behou word.</description>
+		<description lang="ca_ES">Redissenyada completament per oferir un aspecte modern, tot conservant l'estil clàssic d'Aeon.</description>
 		<description lang="cs_CZ">Kompletně přepracováno pro moderní vzhled při zachování klasického stylu Aeon.</description>
 		<description lang="de_DE">Komplett neu designed für ein modernes Aussehen und das klassische Aeon-Feeling beizubehalten.</description>
 		<description lang="el_GR">Πλήρως επανασχεδιασμένο για να προσφέρει μια μοντέρνα αισθητική, διατηρώντας ταυτόχρονα την κλασική ομορφιά του Aeon.</description>
