@@ -329,7 +329,7 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
 
 <addon id="script.skin.info.service"
 	   name="Skin Info Service"
-	   version="2.0.3"
+	   version="2.0.3.1"
 	   provider-name="MikeSiLVO">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1" />
@@ -492,11 +492,11 @@ v1.5.0: publishes the rest of libdovi's RPU metadata: L8 saturation/hue trim vec
   </extension>
 </addon>
 
-<addon id="skin.aeon.nox.silvo" version="11.0.0.55" name="Aeon Nox: SiLVO" provider-name="SiLVO">
+<addon id="skin.aeon.nox.silvo" version="11.0.0.56" name="Aeon Nox: SiLVO" provider-name="SiLVO">
 	<requires>
 		<import addon="xbmc.gui" version="5.18.0" />
 		<import addon="script.skinshortcuts" version="3.0.7~beta2" />
-		<import addon="script.skin.info.service" version="2.0.3" />
+		<import addon="script.skin.info.service" version="2.0.3.1" />
 		<import addon="resource.images.studios.white" version="0.0.1" />
 		<import addon="resource.images.recordlabels.white" version="0.0.1" />
 		<import addon="resource.images.weathericons.white" version="0.0.1" />
